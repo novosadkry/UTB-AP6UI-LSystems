@@ -260,12 +260,6 @@ def Lsystem(
         export_obj(segments, obj_path)
         print(f"  OBJ       : {obj_path}")
 
-    fig = make_fig(words[-1], f"{title}  [iteration {iterations}]")
-    final_path = os.path.join(output_dir, f"{title}_final.png")
-    fig.savefig(final_path, dpi=150, bbox_inches="tight", facecolor="white")
-    plt.close(fig)
-    print(f"  Final PNG : {final_path}")
-
     return words
 
 
